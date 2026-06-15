@@ -1,0 +1,6 @@
+{
+  "name": "SafeTunnel",
+  "description": "SafeTunnel - A geometrically balanced, lightning-fast secure VPN connection client.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
